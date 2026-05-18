@@ -1,0 +1,13 @@
+{
+  "files.exclude": {
+    "**/win-unpacked/**": true,
+    "**/node_modules": true,
+    "**/.agent/**": true
+  },
+  "search.exclude": {
+    "**/win-unpacked/**": true
+  },
+  "files.watcherExclude": {
+    "**/win-unpacked/**": true
+  }
+}

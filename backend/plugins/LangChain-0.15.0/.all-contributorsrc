@@ -1,0 +1,189 @@
+{
+  "files": [
+    "README.md"
+  ],
+  "imageSize": 100,
+  "commit": false,
+  "commitType": "docs",
+  "commitConvention": "angular",
+  "contributors": [
+    {
+      "login": "HavenDV",
+      "name": "Konstantin S.",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3002068?v=4",
+      "profile": "https://www.upwork.com/freelancers/~017b1ad6f6af9cc189",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    },
+    {
+      "login": "TesAnti",
+      "name": "TesAnti",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8780022?v=4",
+      "profile": "https://github.com/TesAnti",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    },
+    {
+      "login": "khoroshevj",
+      "name": "Khoroshev Evgeniy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13628506?v=4",
+      "profile": "https://github.com/khoroshevj",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    },
+    {
+      "login": "SiegDuch",
+      "name": "SiegDuch",
+      "avatar_url": "https://avatars.githubusercontent.com/u/104992451?v=4",
+      "profile": "https://github.com/SiegDuch",
+      "contributions": [
+        "infra"
+      ]
+    },
+    {
+      "login": "gunpal5",
+      "name": "gunpal5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10114874?v=4",
+      "profile": "https://github.com/gunpal5",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    },
+    {
+      "login": "kharedev247",
+      "name": "Ketan Khare",
+      "avatar_url": "https://avatars.githubusercontent.com/u/72281217?v=4",
+      "profile": "https://github.com/kharedev247",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    },
+    {
+      "login": "IRooc",
+      "name": "Roderic Bos",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5981147?v=4",
+      "profile": "http://rooc.nl",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    },
+    {
+      "login": "hiptopjones",
+      "name": "Peter James",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3208743?v=4",
+      "profile": "https://github.com/hiptopjones",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    },
+    {
+      "login": "curlyfro",
+      "name": "Ty Augustine",
+      "avatar_url": "https://avatars.githubusercontent.com/u/127311?v=4",
+      "profile": "https://github.com/curlyfro",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    },
+    {
+      "login": "ericgreenmix",
+      "name": "Eric Green",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1297049?v=4",
+      "profile": "https://github.com/ericgreenmix",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    },
+    {
+      "login": "Lyx52",
+      "name": "Lyx52",
+      "avatar_url": "https://avatars.githubusercontent.com/u/55701905?v=4",
+      "profile": "https://github.com/Lyx52",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    },
+    {
+      "login": "fiorelorenzo",
+      "name": "Lorenzo Fiore",
+      "avatar_url": "https://avatars.githubusercontent.com/u/29930922?v=4",
+      "profile": "https://github.com/fiorelorenzo",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    },
+    {
+      "login": "matt-regier",
+      "name": "matt-regier",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13575802?v=4",
+      "profile": "https://github.com/matt-regier",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    },
+    {
+      "login": "jekakmail",
+      "name": "Sotski Eugene",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1722792?v=4",
+      "profile": "https://github.com/jekakmail",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "vikhyat90",
+      "name": "vikhyat90",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9795857?v=4",
+      "profile": "https://github.com/vikhyat90",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    },
+    {
+      "login": "ceejeeb",
+      "name": "ceejeeb",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11246686?v=4",
+      "profile": "https://github.com/ceejeeb",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    }
+  ],
+  "contributorsPerLine": 7,
+  "skipCi": true,
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "projectName": "LangChain",
+  "projectOwner": "tryAGI"
+}

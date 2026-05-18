@@ -1,0 +1,12 @@
+# Agent / AI tools
+.agent/
+
+# Build outputs (root level)
+/build/
+
+# Local dotnet tools
+.dotnet/
+
+# OS files
+.DS_Store
+Thumbs.db

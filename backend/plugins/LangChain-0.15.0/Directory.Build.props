@@ -1,0 +1,6 @@
+<Project>
+    <!-- Override parent Directory.Build.props to disable MinVer -->
+    <PropertyGroup>
+        <MinVerSkip>true</MinVerSkip>
+    </PropertyGroup>
+</Project>

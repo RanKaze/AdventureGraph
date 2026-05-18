@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12</LangVersion>
+    <RootNamespace>AdventureGraph.Shared</RootNamespace>
+    <AssemblyName>AdventureGraph.Shared</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="8.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\plugins\LangChain-0.15.0\src\Core\src\LangChain.Core.csproj" />
+    <ProjectReference Include="..\..\plugins\LangChain-0.15.0\src\Providers\OpenAI\src\LangChain.Providers.OpenAI.csproj" />
+  </ItemGroup>
+
+</Project>
